@@ -145,5 +145,5 @@ function init() {
     getData();
 }
 
-//inicializa a aplicação ao carrregar a página
+//inicializa a aplicação ao carregar a página
 window.onload = init;
